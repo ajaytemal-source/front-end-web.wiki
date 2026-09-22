@@ -1,0 +1,8 @@
+- For most functional websites, ensuring clarity and minimal visual clutter are ideal. For more experimental pages, this design can be intentional.
+- There is a lot of overlap between the UI/UX talk in this class with a Human-Computer Interface (HCI) class I’m taking as well.
+- In regards to how others navigated my website, I believe that they found it relatively straightforward. I created a tutorial website withe three steps. I added links at each of thr steps that elaborated on them further. What was interesting about this was that it was nearly an even split between people who clicked the ‘extra help’ at each step and those who didn’t. (Maybe this is indicative about how users read through layered document-like content?)
+- When drawing a website’s experience as a map, I found that it can further emphasize its ‘absurd/abnormal’ nature (https://fauux.neocities.org/). Just one unstructured webpage leading to the next showed how unpractical a website like that is - which isn’t always a bad thing, as I’m sure practicality wasn’t a primary focus when making a website like this.
+- A visitor to my website became confused when clicking a link on my page but not being able to naturally navigate back without using native browser functions (like a back button).
+- I found navigation through this website really visually enticing: https://activetheory.net/
+    - There’s a lot to play around here, and the choice of climbing/descending a spine not only looks really cool, but likely resonates with how the Active Theory team views there work/history.
+- I showed the HTML page I’ve been working on in class to my brother, and he said it wasn’t ‘visually stimulating’ enough. (Probably because non-dynamic feeling webpages was before his time.)

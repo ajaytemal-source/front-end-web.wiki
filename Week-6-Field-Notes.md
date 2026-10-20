@@ -1,0 +1,5 @@
+- I was questioned on my ASCII art and how it would be added to create balance - considering I'm looking to have it as a dynamic background piece, I need to consider how I can achieve that while still keeping the design generally minimal.
+- GitHub Pages is actually really convenient! Will definitely use this in the future
+- It feels like there is a gap between the design 'in my head' versus what I see, and I see that most commonly when picking from public fonts. For some reason, they never sit right with me.
+- I've done some design thinking around the ASCII art, thinking of background particles, almost like falling leaves or snow. 
+- My idea didn't change too much when others encountered it, at least not how I perceived it. To be honest, a portfolio + blog page is somewhat universally understood. However, I think the 'vibes' could've been conveyed better on my end.

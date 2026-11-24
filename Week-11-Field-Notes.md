@@ -1,0 +1,8 @@
+(Was out for this week's class - my field notes are based on the Week 11 Notes)
+- This week was about what happens after the data arrives: the same collection can become evidence, a portrait, or an argument depending on what you keep, what you rank, and what you leave out.
+- Receiving information is the first step, framing that information follows this
+- Fetching via APIs was already something familiar to me, but sorting/grouping was new, and changed how the page felt to make. A list of posts is just a pile. Ranked by word count, it starts to claim that some people talk more than others, even when the writing is fake and the differences are small.
+- The table makes that comparison easy to see, and it also hides everything else: comments, readers, whether anyone asked them to speak. Length isn’t importance but ranking it still implies it.
+- For the homework I kept going with JSONPlaceholder so it could sit next to last week’s thought page. Instead of one random post, fetch pulls all 100 posts and the 10 users, groups them, counts words, and sorts loudest first. Clicking a name shows one of that author’s posts.
+- I used a table rather than a chart so the numbers stay readable, and I titled it JSONPlaceholder’s Top Users to make the framing obvious.
+- For the final project I am nearly certain I’ll continue to work on my portfolio website. The ideas of that execution may vary, but this will likely be what I’ll continue to work on.

@@ -1,0 +1,6 @@
+- This week was about building a bigger page from smaller reusable parts - One piece of code used more than once instead of rewriting the same behavior for every corner of the site.
+- A list of pages is essentially just a pile of files. As for my portfolio, once thoughts, projects, and resources share a header, type, gutters, and fade, they start to feel like one site, and only the middle changes.
+- For my working portfolio, The two side margins already work that way. Same code on the left and the right; each instance drifts on its own. What they share is the weather. What makes them individual is where they sit, and which way a line is going.
+- Thinking in those pieces made the portfolio easier to plan, and also hid the work: a visitor never sees that both gutters are one system, they just see dashes at the edges.
+- For the final project, I'll be staying with the portfolio. Some recent changes: cream typography on the night-blue, featured thoughts in a list, the animation as 'atmosphere' rather than the thing users came for.
+- I'm thinking that posts would come from an API I host as JSON instead of a new HTML file each time. The margins have to survive phones and laptops, and they shouldn’t be required to use the page.

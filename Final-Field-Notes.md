@@ -13,3 +13,5 @@ I was surprised by how much of web design comes down to human assumptions rather
 _What possibilities have opened up that you would like to continue exploring?_
 
 I want to keep developing my portfolio as a living site rather than leaving it as a class project, filling it with writing I'd like to publish. I plan to keep the gutter animation as an ambient background layer, provided it stays optional, works cleanly on mobile, and never blocks core usability. Moving forward, my main design goal is this: I want the user to understand me through my website's content and design.
+
+[Final Website](https://ajaytemal-source.github.io/portfolio/)
